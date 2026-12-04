@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e249-graph-policies-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e249-graph-policies-2026-11-25/",
+   "decision_id": "fd_e8e0f38084a64e5bbf0a541b",
+   "ip_flagged": 0,
+   "merkle_root": "f0ab701418331871c9a079e4216f190f54d7303c6208af4f87754fde855f5268",
+   "seal_label": "OMEGA-000000192",
+   "seal_number": 192,
+   "sealed_at": "2026-11-25T04:50:09Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e249_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e249.verify.v1\", \"checks\": 26, \"passed\": 26, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\"}"
+  }
+ }
+}
